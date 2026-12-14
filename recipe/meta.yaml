@@ -3,7 +3,7 @@
 
 package:
   name: r-r2winbugs
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f0c72ce93c27a758ee4abc1ddda145f5a605dad28893f55254fb91b31dcb77ee
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
